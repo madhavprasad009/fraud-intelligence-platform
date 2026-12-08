@@ -1,0 +1,15 @@
+services:
+  api:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      DATABASE_URL: postgresql://fraud:fraud@db:5432/fraud
+    depends_on: [db]
+  dashboard:
+    build: .
+    command: streamlit run frontend/dashboard.py --server.port 8501 --server.address 0.0.0.0
+    ports: ["8501:8501"]
+  db:
+    image: postgres:16
+    environment: {POSTGRES_USER: fraud, POSTGRES_PASSWORD: fraud, POSTGRES_DB: fraud}
+    ports: ["5432:5432"]

@@ -1,0 +1,104 @@
+{
+  "dataset": "PaySim-format synthetic sample",
+  "n_rows": 251711,
+  "n_fraud": 1711,
+  "split_step": 594.0,
+  "test_rows": 50085,
+  "selected_model": "XGBoost",
+  "models": {
+    "Logistic Regression": {
+      "precision": 0.1567,
+      "recall": 0.9351,
+      "f1": 0.2684,
+      "pr_auc": 0.4931,
+      "roc_auc": 0.9899,
+      "false_positive_rate": 0.037453,
+      "tp": 346,
+      "fp": 1862,
+      "fn": 24,
+      "tn": 47853,
+      "train_seconds": 0.9
+    },
+    "Random Forest": {
+      "precision": 0.5261,
+      "recall": 0.8432,
+      "f1": 0.648,
+      "pr_auc": 0.7346,
+      "roc_auc": 0.9959,
+      "false_positive_rate": 0.005652,
+      "tp": 312,
+      "fp": 281,
+      "fn": 58,
+      "tn": 49434,
+      "train_seconds": 16.4
+    },
+    "XGBoost": {
+      "precision": 0.6892,
+      "recall": 0.773,
+      "f1": 0.7287,
+      "pr_auc": 0.8106,
+      "roc_auc": 0.997,
+      "false_positive_rate": 0.002595,
+      "tp": 286,
+      "fp": 129,
+      "fn": 84,
+      "tn": 49586,
+      "train_seconds": 3.0
+    }
+  },
+  "latency_ms": 1.79,
+  "thresholds": {
+    "block": 0.9,
+    "review": 0.5
+  },
+  "feature_importance": [
+    [
+      "drains_account",
+      0.4912000000476837
+    ],
+    [
+      "error_balance_orig",
+      0.16680000722408295
+    ],
+    [
+      "type_CASH_IN",
+      0.09480000287294388
+    ],
+    [
+      "type_PAYMENT",
+      0.06840000301599503
+    ],
+    [
+      "dest_is_merchant",
+      0.044199999421834946
+    ],
+    [
+      "dest_zero_before",
+      0.02889999933540821
+    ],
+    [
+      "amount",
+      0.015799999237060547
+    ],
+    [
+      "type_TRANSFER",
+      0.014399999752640724
+    ],
+    [
+      "amount_to_balance",
+      0.014000000432133675
+    ],
+    [
+      "type_CASH_OUT",
+      0.013000000268220901
+    ],
+    [
+      "log_amount",
+      0.012000000104308128
+    ],
+    [
+      "error_balance_dest",
+      0.009200000204145908
+    ]
+  ]
+}

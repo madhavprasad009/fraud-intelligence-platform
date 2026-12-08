@@ -1,0 +1,7 @@
+{
+  "roc_auc": 0.8966,
+  "pr_auc": 0.1931,
+  "threshold_p99_normal": 0.90241,
+  "recall_at_threshold": 0.4216,
+  "flag_rate_at_threshold": 0.0207
+}

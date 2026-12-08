@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+database/*.db
+# Large regenerated data (run_pipeline.py rebuilds it)
+datasets/paysim_sample.csv
+datasets/processed.parquet
+datasets/PS_*.csv
+# Kept in git so the hosted dashboard works out of the box:
+# datasets/scored_test.parquet, datasets/edges.parquet, models/, reports/

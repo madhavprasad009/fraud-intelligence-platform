@@ -1,5 +1,8 @@
 # AI-Powered Financial Fraud Detection & Risk Intelligence Platform
 
+**Live dashboard:** https://fraud-intelligence-platform-gd8zhr6qpwmjfgclxsqjdi.streamlit.app/ (synthetic PaySim-format data)
+
+
 A prototype platform that scores financial transactions for fraud, explains every decision,
 finds suspicious account networks and helps an analyst investigate a case in plain English.
 
